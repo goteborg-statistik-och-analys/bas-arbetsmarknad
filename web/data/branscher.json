@@ -561,6 +561,13 @@
   },
   {
     "region": "Riket",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 5405206
+  },
+  {
+    "region": "Riket",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -1118,6 +1125,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 100370
+  },
+  {
+    "region": "Riket",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 97685
   },
   {
     "region": "Riket",
@@ -1681,6 +1695,13 @@
   },
   {
     "region": "Riket",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 570501
+  },
+  {
+    "region": "Riket",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -2238,6 +2259,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 65725
+  },
+  {
+    "region": "Riket",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 65426
   },
   {
     "region": "Riket",
@@ -2801,6 +2829,13 @@
   },
   {
     "region": "Riket",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 374098
+  },
+  {
+    "region": "Riket",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -3358,6 +3393,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 645103
+  },
+  {
+    "region": "Riket",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 633367
   },
   {
     "region": "Riket",
@@ -3921,6 +3963,13 @@
   },
   {
     "region": "Riket",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 235887
+  },
+  {
+    "region": "Riket",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -4478,6 +4527,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 236834
+  },
+  {
+    "region": "Riket",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 230873
   },
   {
     "region": "Riket",
@@ -5041,6 +5097,13 @@
   },
   {
     "region": "Riket",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 242796
+  },
+  {
+    "region": "Riket",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -5598,6 +5661,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 113541
+  },
+  {
+    "region": "Riket",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 113657
   },
   {
     "region": "Riket",
@@ -6161,6 +6231,13 @@
   },
   {
     "region": "Riket",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 90077
+  },
+  {
+    "region": "Riket",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -6718,6 +6795,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 685193
+  },
+  {
+    "region": "Riket",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 686765
   },
   {
     "region": "Riket",
@@ -7281,6 +7365,13 @@
   },
   {
     "region": "Riket",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 379875
+  },
+  {
+    "region": "Riket",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -7838,6 +7929,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 519216
+  },
+  {
+    "region": "Riket",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 528127
   },
   {
     "region": "Riket",
@@ -8401,6 +8499,13 @@
   },
   {
     "region": "Riket",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 904252
+  },
+  {
+    "region": "Riket",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -8961,6 +9066,13 @@
   },
   {
     "region": "Riket",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 246190
+  },
+  {
+    "region": "Riket",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -9518,6 +9630,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 5468
+  },
+  {
+    "region": "Riket",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 5641
   },
   {
     "region": "Stockholms län",
@@ -10081,6 +10200,13 @@
   },
   {
     "region": "Stockholms län",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 1398169
+  },
+  {
+    "region": "Stockholms län",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -10638,6 +10764,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 5213
+  },
+  {
+    "region": "Stockholms län",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 5101
   },
   {
     "region": "Stockholms län",
@@ -11201,6 +11334,13 @@
   },
   {
     "region": "Stockholms län",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 68269
+  },
+  {
+    "region": "Stockholms län",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -11758,6 +11898,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 14377
+  },
+  {
+    "region": "Stockholms län",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 14498
   },
   {
     "region": "Stockholms län",
@@ -12321,6 +12468,13 @@
   },
   {
     "region": "Stockholms län",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 87518
+  },
+  {
+    "region": "Stockholms län",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -12878,6 +13032,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 172096
+  },
+  {
+    "region": "Stockholms län",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 170503
   },
   {
     "region": "Stockholms län",
@@ -13441,6 +13602,13 @@
   },
   {
     "region": "Stockholms län",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 64512
+  },
+  {
+    "region": "Stockholms län",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -13998,6 +14166,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 67506
+  },
+  {
+    "region": "Stockholms län",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 68773
   },
   {
     "region": "Stockholms län",
@@ -14561,6 +14736,13 @@
   },
   {
     "region": "Stockholms län",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 121909
+  },
+  {
+    "region": "Stockholms län",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -15118,6 +15300,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 68952
+  },
+  {
+    "region": "Stockholms län",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 69082
   },
   {
     "region": "Stockholms län",
@@ -15681,6 +15870,13 @@
   },
   {
     "region": "Stockholms län",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 23611
+  },
+  {
+    "region": "Stockholms län",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -16238,6 +16434,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 232518
+  },
+  {
+    "region": "Stockholms län",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 233443
   },
   {
     "region": "Stockholms län",
@@ -16801,6 +17004,13 @@
   },
   {
     "region": "Stockholms län",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 96479
+  },
+  {
+    "region": "Stockholms län",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -17358,6 +17568,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 125783
+  },
+  {
+    "region": "Stockholms län",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 124227
   },
   {
     "region": "Stockholms län",
@@ -17921,6 +18138,13 @@
   },
   {
     "region": "Stockholms län",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 171473
+  },
+  {
+    "region": "Stockholms län",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -18481,6 +18705,13 @@
   },
   {
     "region": "Stockholms län",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 77466
+  },
+  {
+    "region": "Stockholms län",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -19038,6 +19269,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 1311
+  },
+  {
+    "region": "Stockholms län",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 1298
   },
   {
     "region": "Stockholm",
@@ -19601,6 +19839,13 @@
   },
   {
     "region": "Stockholm",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 759100
+  },
+  {
+    "region": "Stockholm",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -20158,6 +20403,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 1330
+  },
+  {
+    "region": "Stockholm",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 1332
   },
   {
     "region": "Stockholm",
@@ -20721,6 +20973,13 @@
   },
   {
     "region": "Stockholm",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 17441
+  },
+  {
+    "region": "Stockholm",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -21278,6 +21537,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 4092
+  },
+  {
+    "region": "Stockholm",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 4180
   },
   {
     "region": "Stockholm",
@@ -21841,6 +22107,13 @@
   },
   {
     "region": "Stockholm",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 30430
+  },
+  {
+    "region": "Stockholm",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -22398,6 +22671,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 83053
+  },
+  {
+    "region": "Stockholm",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 82553
   },
   {
     "region": "Stockholm",
@@ -22961,6 +23241,13 @@
   },
   {
     "region": "Stockholm",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 26107
+  },
+  {
+    "region": "Stockholm",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -23518,6 +23805,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 41876
+  },
+  {
+    "region": "Stockholm",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 43306
   },
   {
     "region": "Stockholm",
@@ -24081,6 +24375,13 @@
   },
   {
     "region": "Stockholm",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 100392
+  },
+  {
+    "region": "Stockholm",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -24638,6 +24939,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 52128
+  },
+  {
+    "region": "Stockholm",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 52259
   },
   {
     "region": "Stockholm",
@@ -25201,6 +25509,13 @@
   },
   {
     "region": "Stockholm",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 14755
+  },
+  {
+    "region": "Stockholm",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -25758,6 +26073,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 152274
+  },
+  {
+    "region": "Stockholm",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 153270
   },
   {
     "region": "Stockholm",
@@ -26321,6 +26643,13 @@
   },
   {
     "region": "Stockholm",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 50244
+  },
+  {
+    "region": "Stockholm",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -26878,6 +27207,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 60785
+  },
+  {
+    "region": "Stockholm",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 57302
   },
   {
     "region": "Stockholm",
@@ -27441,6 +27777,13 @@
   },
   {
     "region": "Stockholm",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 73436
+  },
+  {
+    "region": "Stockholm",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -28001,6 +28344,13 @@
   },
   {
     "region": "Stockholm",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 51491
+  },
+  {
+    "region": "Stockholm",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -28558,6 +28908,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 624
+  },
+  {
+    "region": "Stockholm",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 594
   },
   {
     "region": "Uppsala län",
@@ -29121,6 +29478,13 @@
   },
   {
     "region": "Uppsala län",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 182629
+  },
+  {
+    "region": "Uppsala län",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -29678,6 +30042,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 3597
+  },
+  {
+    "region": "Uppsala län",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 3520
   },
   {
     "region": "Uppsala län",
@@ -30241,6 +30612,13 @@
   },
   {
     "region": "Uppsala län",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 12359
+  },
+  {
+    "region": "Uppsala län",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -30798,6 +31176,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 2826
+  },
+  {
+    "region": "Uppsala län",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 2827
   },
   {
     "region": "Uppsala län",
@@ -31361,6 +31746,13 @@
   },
   {
     "region": "Uppsala län",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 14049
+  },
+  {
+    "region": "Uppsala län",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -31918,6 +32310,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 19480
+  },
+  {
+    "region": "Uppsala län",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 19121
   },
   {
     "region": "Uppsala län",
@@ -32481,6 +32880,13 @@
   },
   {
     "region": "Uppsala län",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 5613
+  },
+  {
+    "region": "Uppsala län",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -33038,6 +33444,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 6365
+  },
+  {
+    "region": "Uppsala län",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 6376
   },
   {
     "region": "Uppsala län",
@@ -33601,6 +34014,13 @@
   },
   {
     "region": "Uppsala län",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 5231
+  },
+  {
+    "region": "Uppsala län",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -34158,6 +34578,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 1321
+  },
+  {
+    "region": "Uppsala län",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 1348
   },
   {
     "region": "Uppsala län",
@@ -34721,6 +35148,13 @@
   },
   {
     "region": "Uppsala län",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 3116
+  },
+  {
+    "region": "Uppsala län",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -35278,6 +35712,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 23119
+  },
+  {
+    "region": "Uppsala län",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 23252
   },
   {
     "region": "Uppsala län",
@@ -35841,6 +36282,13 @@
   },
   {
     "region": "Uppsala län",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 16972
+  },
+  {
+    "region": "Uppsala län",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -36398,6 +36846,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 23186
+  },
+  {
+    "region": "Uppsala län",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 24080
   },
   {
     "region": "Uppsala län",
@@ -36961,6 +37416,13 @@
   },
   {
     "region": "Uppsala län",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 35973
+  },
+  {
+    "region": "Uppsala län",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -37521,6 +37983,13 @@
   },
   {
     "region": "Uppsala län",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 8590
+  },
+  {
+    "region": "Uppsala län",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -38078,6 +38547,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 186
+  },
+  {
+    "region": "Uppsala län",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 203
   },
   {
     "region": "Södermanlands län",
@@ -38641,6 +39117,13 @@
   },
   {
     "region": "Södermanlands län",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 128074
+  },
+  {
+    "region": "Södermanlands län",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -39198,6 +39681,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 2619
+  },
+  {
+    "region": "Södermanlands län",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 2525
   },
   {
     "region": "Södermanlands län",
@@ -39761,6 +40251,13 @@
   },
   {
     "region": "Södermanlands län",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 15885
+  },
+  {
+    "region": "Södermanlands län",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -40318,6 +40815,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 1733
+  },
+  {
+    "region": "Södermanlands län",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 1729
   },
   {
     "region": "Södermanlands län",
@@ -40881,6 +41385,13 @@
   },
   {
     "region": "Södermanlands län",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 10337
+  },
+  {
+    "region": "Södermanlands län",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -41438,6 +41949,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 14659
+  },
+  {
+    "region": "Södermanlands län",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 14404
   },
   {
     "region": "Södermanlands län",
@@ -42001,6 +42519,13 @@
   },
   {
     "region": "Södermanlands län",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 5069
+  },
+  {
+    "region": "Södermanlands län",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -42558,6 +43083,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 5128
+  },
+  {
+    "region": "Södermanlands län",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 4989
   },
   {
     "region": "Södermanlands län",
@@ -43121,6 +43653,13 @@
   },
   {
     "region": "Södermanlands län",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 1622
+  },
+  {
+    "region": "Södermanlands län",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -43678,6 +44217,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 1001
+  },
+  {
+    "region": "Södermanlands län",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 998
   },
   {
     "region": "Södermanlands län",
@@ -44241,6 +44787,13 @@
   },
   {
     "region": "Södermanlands län",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 2880
+  },
+  {
+    "region": "Södermanlands län",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -44798,6 +45351,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 11561
+  },
+  {
+    "region": "Södermanlands län",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 11513
   },
   {
     "region": "Södermanlands län",
@@ -45361,6 +45921,13 @@
   },
   {
     "region": "Södermanlands län",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 8463
+  },
+  {
+    "region": "Södermanlands län",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -45918,6 +46485,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 13503
+  },
+  {
+    "region": "Södermanlands län",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 14039
   },
   {
     "region": "Södermanlands län",
@@ -46481,6 +47055,13 @@
   },
   {
     "region": "Södermanlands län",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 27510
+  },
+  {
+    "region": "Södermanlands län",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -47041,6 +47622,13 @@
   },
   {
     "region": "Södermanlands län",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 5885
+  },
+  {
+    "region": "Södermanlands län",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -47598,6 +48186,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 279
+  },
+  {
+    "region": "Södermanlands län",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 232
   },
   {
     "region": "Östergötlands län",
@@ -48161,6 +48756,13 @@
   },
   {
     "region": "Östergötlands län",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 238389
+  },
+  {
+    "region": "Östergötlands län",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -48718,6 +49320,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 5458
+  },
+  {
+    "region": "Östergötlands län",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 5270
   },
   {
     "region": "Östergötlands län",
@@ -49281,6 +49890,13 @@
   },
   {
     "region": "Östergötlands län",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 34840
+  },
+  {
+    "region": "Östergötlands län",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -49838,6 +50454,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 3182
+  },
+  {
+    "region": "Östergötlands län",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 3147
   },
   {
     "region": "Östergötlands län",
@@ -50401,6 +51024,13 @@
   },
   {
     "region": "Östergötlands län",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 15160
+  },
+  {
+    "region": "Östergötlands län",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -50958,6 +51588,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 24680
+  },
+  {
+    "region": "Östergötlands län",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 24112
   },
   {
     "region": "Östergötlands län",
@@ -51521,6 +52158,13 @@
   },
   {
     "region": "Östergötlands län",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 9493
+  },
+  {
+    "region": "Östergötlands län",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -52078,6 +52722,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 9057
+  },
+  {
+    "region": "Östergötlands län",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 8823
   },
   {
     "region": "Östergötlands län",
@@ -52641,6 +53292,13 @@
   },
   {
     "region": "Östergötlands län",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 9234
+  },
+  {
+    "region": "Östergötlands län",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -53198,6 +53856,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 2344
+  },
+  {
+    "region": "Östergötlands län",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 2327
   },
   {
     "region": "Östergötlands län",
@@ -53761,6 +54426,13 @@
   },
   {
     "region": "Östergötlands län",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 3997
+  },
+  {
+    "region": "Östergötlands län",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -54318,6 +54990,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 30095
+  },
+  {
+    "region": "Östergötlands län",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 30316
   },
   {
     "region": "Östergötlands län",
@@ -54881,6 +55560,13 @@
   },
   {
     "region": "Östergötlands län",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 17211
+  },
+  {
+    "region": "Östergötlands län",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -55438,6 +56124,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 21866
+  },
+  {
+    "region": "Östergötlands län",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 22325
   },
   {
     "region": "Östergötlands län",
@@ -56001,6 +56694,13 @@
   },
   {
     "region": "Östergötlands län",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 42432
+  },
+  {
+    "region": "Östergötlands län",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -56557,6 +57257,13 @@
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2026M08",
+    "antal": 9552
+  },
+  {
+    "region": "Östergötlands län",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
     "antal": 9552
   },
   {
@@ -57120,6 +57827,13 @@
     "antal": 140
   },
   {
+    "region": "Östergötlands län",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 151
+  },
+  {
     "region": "Jönköpings län",
     "branschkod": "A-U+US",
     "bransch": "Total",
@@ -57678,6 +58392,13 @@
     "bransch": "Total",
     "månad": "2026M08",
     "antal": 194708
+  },
+  {
+    "region": "Jönköpings län",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 193226
   },
   {
     "region": "Jönköpings län",
@@ -58241,6 +58962,13 @@
   },
   {
     "region": "Jönköpings län",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 5169
+  },
+  {
+    "region": "Jönköpings län",
     "branschkod": "B+C",
     "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
     "månad": "2020M01",
@@ -58798,6 +59526,13 @@
     "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
     "månad": "2026M08",
     "antal": 39876
+  },
+  {
+    "region": "Jönköpings län",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 39509
   },
   {
     "region": "Jönköpings län",
@@ -59361,6 +60096,13 @@
   },
   {
     "region": "Jönköpings län",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 2182
+  },
+  {
+    "region": "Jönköpings län",
     "branschkod": "F",
     "bransch": "byggindustri",
     "månad": "2020M01",
@@ -59918,6 +60660,13 @@
     "bransch": "byggindustri",
     "månad": "2026M08",
     "antal": 11227
+  },
+  {
+    "region": "Jönköpings län",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 11155
   },
   {
     "region": "Jönköpings län",
@@ -60481,6 +61230,13 @@
   },
   {
     "region": "Jönköpings län",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 22690
+  },
+  {
+    "region": "Jönköpings län",
     "branschkod": "H",
     "bransch": "transport- och magasineringsföretag",
     "månad": "2020M01",
@@ -61038,6 +61794,13 @@
     "bransch": "transport- och magasineringsföretag",
     "månad": "2026M08",
     "antal": 10875
+  },
+  {
+    "region": "Jönköpings län",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 10819
   },
   {
     "region": "Jönköpings län",
@@ -61601,6 +62364,13 @@
   },
   {
     "region": "Jönköpings län",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 6330
+  },
+  {
+    "region": "Jönköpings län",
     "branschkod": "J",
     "bransch": "informations- och kommunikationsföretag",
     "månad": "2020M01",
@@ -62158,6 +62928,13 @@
     "bransch": "informations- och kommunikationsföretag",
     "månad": "2026M08",
     "antal": 3067
+  },
+  {
+    "region": "Jönköpings län",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 3086
   },
   {
     "region": "Jönköpings län",
@@ -62721,6 +63498,13 @@
   },
   {
     "region": "Jönköpings län",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 973
+  },
+  {
+    "region": "Jönköpings län",
     "branschkod": "L",
     "bransch": "fastighetsbolag och fastighetsförvaltare",
     "månad": "2020M01",
@@ -63278,6 +64062,13 @@
     "bransch": "fastighetsbolag och fastighetsförvaltare",
     "månad": "2026M08",
     "antal": 2768
+  },
+  {
+    "region": "Jönköpings län",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 2692
   },
   {
     "region": "Jönköpings län",
@@ -63841,6 +64632,13 @@
   },
   {
     "region": "Jönköpings län",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 16895
+  },
+  {
+    "region": "Jönköpings län",
     "branschkod": "O",
     "bransch": "civila myndigheter och försvaret",
     "månad": "2020M01",
@@ -64398,6 +65196,13 @@
     "bransch": "civila myndigheter och försvaret",
     "månad": "2026M08",
     "antal": 11217
+  },
+  {
+    "region": "Jönköpings län",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 11228
   },
   {
     "region": "Jönköpings län",
@@ -64961,6 +65766,13 @@
   },
   {
     "region": "Jönköpings län",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 18269
+  },
+  {
+    "region": "Jönköpings län",
     "branschkod": "Q",
     "bransch": "enheter för vård och omsorg, socialtjänst",
     "månad": "2020M01",
@@ -65518,6 +66330,13 @@
     "bransch": "enheter för vård och omsorg, socialtjänst",
     "månad": "2026M08",
     "antal": 35956
+  },
+  {
+    "region": "Jönköpings län",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 35245
   },
   {
     "region": "Jönköpings län",
@@ -66081,6 +66900,13 @@
   },
   {
     "region": "Jönköpings län",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 6724
+  },
+  {
+    "region": "Jönköpings län",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -66638,6 +67464,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 213
+  },
+  {
+    "region": "Jönköpings län",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 257
   },
   {
     "region": "Kronobergs län",
@@ -67201,6 +68034,13 @@
   },
   {
     "region": "Kronobergs län",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 105845
+  },
+  {
+    "region": "Kronobergs län",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -67758,6 +68598,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 3330
+  },
+  {
+    "region": "Kronobergs län",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 3268
   },
   {
     "region": "Kronobergs län",
@@ -68321,6 +69168,13 @@
   },
   {
     "region": "Kronobergs län",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 18506
+  },
+  {
+    "region": "Kronobergs län",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -68878,6 +69732,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 1006
+  },
+  {
+    "region": "Kronobergs län",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 980
   },
   {
     "region": "Kronobergs län",
@@ -69441,6 +70302,13 @@
   },
   {
     "region": "Kronobergs län",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 6214
+  },
+  {
+    "region": "Kronobergs län",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -69998,6 +70866,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 12784
+  },
+  {
+    "region": "Kronobergs län",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 12469
   },
   {
     "region": "Kronobergs län",
@@ -70561,6 +71436,13 @@
   },
   {
     "region": "Kronobergs län",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 4464
+  },
+  {
+    "region": "Kronobergs län",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -71118,6 +72000,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 3282
+  },
+  {
+    "region": "Kronobergs län",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 3330
   },
   {
     "region": "Kronobergs län",
@@ -71681,6 +72570,13 @@
   },
   {
     "region": "Kronobergs län",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 4191
+  },
+  {
+    "region": "Kronobergs län",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -72238,6 +73134,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 987
+  },
+  {
+    "region": "Kronobergs län",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 973
   },
   {
     "region": "Kronobergs län",
@@ -72801,6 +73704,13 @@
   },
   {
     "region": "Kronobergs län",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 1440
+  },
+  {
+    "region": "Kronobergs län",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -73358,6 +74268,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 10934
+  },
+  {
+    "region": "Kronobergs län",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 10854
   },
   {
     "region": "Kronobergs län",
@@ -73921,6 +74838,13 @@
   },
   {
     "region": "Kronobergs län",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 5552
+  },
+  {
+    "region": "Kronobergs län",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -74478,6 +75402,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 10364
+  },
+  {
+    "region": "Kronobergs län",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 10594
   },
   {
     "region": "Kronobergs län",
@@ -75041,6 +75972,13 @@
   },
   {
     "region": "Kronobergs län",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 19203
+  },
+  {
+    "region": "Kronobergs län",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -75601,6 +76539,13 @@
   },
   {
     "region": "Kronobergs län",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 3675
+  },
+  {
+    "region": "Kronobergs län",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -76158,6 +77103,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 129
+  },
+  {
+    "region": "Kronobergs län",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 131
   },
   {
     "region": "Kalmar län",
@@ -76721,6 +77673,13 @@
   },
   {
     "region": "Kalmar län",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 119306
+  },
+  {
+    "region": "Kalmar län",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -77278,6 +78237,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 5149
+  },
+  {
+    "region": "Kalmar län",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 4979
   },
   {
     "region": "Kalmar län",
@@ -77841,6 +78807,13 @@
   },
   {
     "region": "Kalmar län",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 19167
+  },
+  {
+    "region": "Kalmar län",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -78398,6 +79371,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 2205
+  },
+  {
+    "region": "Kalmar län",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 2177
   },
   {
     "region": "Kalmar län",
@@ -78961,6 +79941,13 @@
   },
   {
     "region": "Kalmar län",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 7994
+  },
+  {
+    "region": "Kalmar län",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -79518,6 +80505,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 12510
+  },
+  {
+    "region": "Kalmar län",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 12013
   },
   {
     "region": "Kalmar län",
@@ -80081,6 +81075,13 @@
   },
   {
     "region": "Kalmar län",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 4309
+  },
+  {
+    "region": "Kalmar län",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -80638,6 +81639,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 6362
+  },
+  {
+    "region": "Kalmar län",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 5489
   },
   {
     "region": "Kalmar län",
@@ -81201,6 +82209,13 @@
   },
   {
     "region": "Kalmar län",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 1730
+  },
+  {
+    "region": "Kalmar län",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -81758,6 +82773,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 1021
+  },
+  {
+    "region": "Kalmar län",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 1029
   },
   {
     "region": "Kalmar län",
@@ -82321,6 +83343,13 @@
   },
   {
     "region": "Kalmar län",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 1978
+  },
+  {
+    "region": "Kalmar län",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -82878,6 +83907,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 9796
+  },
+  {
+    "region": "Kalmar län",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 9781
   },
   {
     "region": "Kalmar län",
@@ -83441,6 +84477,13 @@
   },
   {
     "region": "Kalmar län",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 7728
+  },
+  {
+    "region": "Kalmar län",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -83998,6 +85041,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 10847
+  },
+  {
+    "region": "Kalmar län",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 11093
   },
   {
     "region": "Kalmar län",
@@ -84561,6 +85611,13 @@
   },
   {
     "region": "Kalmar län",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 24392
+  },
+  {
+    "region": "Kalmar län",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -85121,6 +86178,13 @@
   },
   {
     "region": "Kalmar län",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 5212
+  },
+  {
+    "region": "Kalmar län",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -85678,6 +86742,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 233
+  },
+  {
+    "region": "Kalmar län",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 229
   },
   {
     "region": "Gotlands län",
@@ -86241,6 +87312,13 @@
   },
   {
     "region": "Gotlands län",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 31650
+  },
+  {
+    "region": "Gotlands län",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -86798,6 +87876,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 1769
+  },
+  {
+    "region": "Gotlands län",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 1663
   },
   {
     "region": "Gotlands län",
@@ -87361,6 +88446,13 @@
   },
   {
     "region": "Gotlands län",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 1887
+  },
+  {
+    "region": "Gotlands län",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -87918,6 +89010,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 338
+  },
+  {
+    "region": "Gotlands län",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 358
   },
   {
     "region": "Gotlands län",
@@ -88481,6 +89580,13 @@
   },
   {
     "region": "Gotlands län",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 2443
+  },
+  {
+    "region": "Gotlands län",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -89038,6 +90144,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 3347
+  },
+  {
+    "region": "Gotlands län",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 3152
   },
   {
     "region": "Gotlands län",
@@ -89601,6 +90714,13 @@
   },
   {
     "region": "Gotlands län",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 1208
+  },
+  {
+    "region": "Gotlands län",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -90158,6 +91278,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 3352
+  },
+  {
+    "region": "Gotlands län",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 2845
   },
   {
     "region": "Gotlands län",
@@ -90721,6 +91848,13 @@
   },
   {
     "region": "Gotlands län",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 339
+  },
+  {
+    "region": "Gotlands län",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -91278,6 +92412,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 601
+  },
+  {
+    "region": "Gotlands län",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 600
   },
   {
     "region": "Gotlands län",
@@ -91841,6 +92982,13 @@
   },
   {
     "region": "Gotlands län",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 476
+  },
+  {
+    "region": "Gotlands län",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -92398,6 +93546,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 2513
+  },
+  {
+    "region": "Gotlands län",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 2466
   },
   {
     "region": "Gotlands län",
@@ -92961,6 +94116,13 @@
   },
   {
     "region": "Gotlands län",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 3451
+  },
+  {
+    "region": "Gotlands län",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -93518,6 +94680,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 2840
+  },
+  {
+    "region": "Gotlands län",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 2958
   },
   {
     "region": "Gotlands län",
@@ -94081,6 +95250,13 @@
   },
   {
     "region": "Gotlands län",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 5919
+  },
+  {
+    "region": "Gotlands län",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -94641,6 +95817,13 @@
   },
   {
     "region": "Gotlands län",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 1813
+  },
+  {
+    "region": "Gotlands län",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -95198,6 +96381,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 47
+  },
+  {
+    "region": "Gotlands län",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 60
   },
   {
     "region": "Blekinge län",
@@ -95761,6 +96951,13 @@
   },
   {
     "region": "Blekinge län",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 76070
+  },
+  {
+    "region": "Blekinge län",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -96318,6 +97515,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 1842
+  },
+  {
+    "region": "Blekinge län",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 1804
   },
   {
     "region": "Blekinge län",
@@ -96881,6 +98085,13 @@
   },
   {
     "region": "Blekinge län",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 13250
+  },
+  {
+    "region": "Blekinge län",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -97438,6 +98649,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 942
+  },
+  {
+    "region": "Blekinge län",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 890
   },
   {
     "region": "Blekinge län",
@@ -98001,6 +99219,13 @@
   },
   {
     "region": "Blekinge län",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 4847
+  },
+  {
+    "region": "Blekinge län",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -98558,6 +99783,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 6095
+  },
+  {
+    "region": "Blekinge län",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 5900
   },
   {
     "region": "Blekinge län",
@@ -99121,6 +100353,13 @@
   },
   {
     "region": "Blekinge län",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 2030
+  },
+  {
+    "region": "Blekinge län",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -99678,6 +100917,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 3004
+  },
+  {
+    "region": "Blekinge län",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 2722
   },
   {
     "region": "Blekinge län",
@@ -100241,6 +101487,13 @@
   },
   {
     "region": "Blekinge län",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 2698
+  },
+  {
+    "region": "Blekinge län",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -100798,6 +102051,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 564
+  },
+  {
+    "region": "Blekinge län",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 558
   },
   {
     "region": "Blekinge län",
@@ -101361,6 +102621,13 @@
   },
   {
     "region": "Blekinge län",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 1223
+  },
+  {
+    "region": "Blekinge län",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -101918,6 +103185,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 6303
+  },
+  {
+    "region": "Blekinge län",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 6077
   },
   {
     "region": "Blekinge län",
@@ -102481,6 +103755,13 @@
   },
   {
     "region": "Blekinge län",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 7877
+  },
+  {
+    "region": "Blekinge län",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -103038,6 +104319,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 7533
+  },
+  {
+    "region": "Blekinge län",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 7756
   },
   {
     "region": "Blekinge län",
@@ -103601,6 +104889,13 @@
   },
   {
     "region": "Blekinge län",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 15676
+  },
+  {
+    "region": "Blekinge län",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -104161,6 +105456,13 @@
   },
   {
     "region": "Blekinge län",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 2704
+  },
+  {
+    "region": "Blekinge län",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -104718,6 +106020,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 66
+  },
+  {
+    "region": "Blekinge län",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 56
   },
   {
     "region": "Skåne län",
@@ -105281,6 +106590,13 @@
   },
   {
     "region": "Skåne län",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 677828
+  },
+  {
+    "region": "Skåne län",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -105838,6 +107154,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 12583
+  },
+  {
+    "region": "Skåne län",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 12222
   },
   {
     "region": "Skåne län",
@@ -106401,6 +107724,13 @@
   },
   {
     "region": "Skåne län",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 61247
+  },
+  {
+    "region": "Skåne län",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -106958,6 +108288,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 7047
+  },
+  {
+    "region": "Skåne län",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 6996
   },
   {
     "region": "Skåne län",
@@ -107521,6 +108858,13 @@
   },
   {
     "region": "Skåne län",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 45331
+  },
+  {
+    "region": "Skåne län",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -108078,6 +109422,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 90273
+  },
+  {
+    "region": "Skåne län",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 88985
   },
   {
     "region": "Skåne län",
@@ -108641,6 +109992,13 @@
   },
   {
     "region": "Skåne län",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 31444
+  },
+  {
+    "region": "Skåne län",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -109198,6 +110556,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 30224
+  },
+  {
+    "region": "Skåne län",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 29075
   },
   {
     "region": "Skåne län",
@@ -109761,6 +111126,13 @@
   },
   {
     "region": "Skåne län",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 27497
+  },
+  {
+    "region": "Skåne län",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -110318,6 +111690,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 9389
+  },
+  {
+    "region": "Skåne län",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 9336
   },
   {
     "region": "Skåne län",
@@ -110881,6 +112260,13 @@
   },
   {
     "region": "Skåne län",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 12788
+  },
+  {
+    "region": "Skåne län",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -111438,6 +112824,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 87063
+  },
+  {
+    "region": "Skåne län",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 87259
   },
   {
     "region": "Skåne län",
@@ -112001,6 +113394,13 @@
   },
   {
     "region": "Skåne län",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 43215
+  },
+  {
+    "region": "Skåne län",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -112558,6 +113958,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 70719
+  },
+  {
+    "region": "Skåne län",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 71825
   },
   {
     "region": "Skåne län",
@@ -113121,6 +114528,13 @@
   },
   {
     "region": "Skåne län",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 119001
+  },
+  {
+    "region": "Skåne län",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -113681,6 +115095,13 @@
   },
   {
     "region": "Skåne län",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 30823
+  },
+  {
+    "region": "Skåne län",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -114238,6 +115659,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 727
+  },
+  {
+    "region": "Skåne län",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 792
   },
   {
     "region": "Malmö",
@@ -114801,6 +116229,13 @@
   },
   {
     "region": "Malmö",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 212774
+  },
+  {
+    "region": "Malmö",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -115358,6 +116793,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 295
+  },
+  {
+    "region": "Malmö",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 284
   },
   {
     "region": "Malmö",
@@ -115921,6 +117363,13 @@
   },
   {
     "region": "Malmö",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 12183
+  },
+  {
+    "region": "Malmö",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -116478,6 +117927,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 2451
+  },
+  {
+    "region": "Malmö",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 2445
   },
   {
     "region": "Malmö",
@@ -117041,6 +118497,13 @@
   },
   {
     "region": "Malmö",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 11142
+  },
+  {
+    "region": "Malmö",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -117598,6 +119061,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 26212
+  },
+  {
+    "region": "Malmö",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 26029
   },
   {
     "region": "Malmö",
@@ -118161,6 +119631,13 @@
   },
   {
     "region": "Malmö",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 10801
+  },
+  {
+    "region": "Malmö",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -118718,6 +120195,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 9347
+  },
+  {
+    "region": "Malmö",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 9405
   },
   {
     "region": "Malmö",
@@ -119281,6 +120765,13 @@
   },
   {
     "region": "Malmö",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 15312
+  },
+  {
+    "region": "Malmö",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -119838,6 +121329,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 5396
+  },
+  {
+    "region": "Malmö",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 5343
   },
   {
     "region": "Malmö",
@@ -120401,6 +121899,13 @@
   },
   {
     "region": "Malmö",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 4533
+  },
+  {
+    "region": "Malmö",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -120958,6 +122463,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 36742
+  },
+  {
+    "region": "Malmö",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 37034
   },
   {
     "region": "Malmö",
@@ -121521,6 +123033,13 @@
   },
   {
     "region": "Malmö",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 16759
+  },
+  {
+    "region": "Malmö",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -122078,6 +123597,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 17873
+  },
+  {
+    "region": "Malmö",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 17917
   },
   {
     "region": "Malmö",
@@ -122641,6 +124167,13 @@
   },
   {
     "region": "Malmö",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 32900
+  },
+  {
+    "region": "Malmö",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -123201,6 +124734,13 @@
   },
   {
     "region": "Malmö",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 10489
+  },
+  {
+    "region": "Malmö",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -123758,6 +125298,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 190
+  },
+  {
+    "region": "Malmö",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 187
   },
   {
     "region": "Hallands län",
@@ -124321,6 +125868,13 @@
   },
   {
     "region": "Hallands län",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 155525
+  },
+  {
+    "region": "Hallands län",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -124878,6 +126432,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 4285
+  },
+  {
+    "region": "Hallands län",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 4184
   },
   {
     "region": "Hallands län",
@@ -125441,6 +127002,13 @@
   },
   {
     "region": "Hallands län",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 15955
+  },
+  {
+    "region": "Hallands län",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -125998,6 +127566,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 3357
+  },
+  {
+    "region": "Hallands län",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 3352
   },
   {
     "region": "Hallands län",
@@ -126561,6 +128136,13 @@
   },
   {
     "region": "Hallands län",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 12730
+  },
+  {
+    "region": "Hallands län",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -127118,6 +128700,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 24233
+  },
+  {
+    "region": "Hallands län",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 23562
   },
   {
     "region": "Hallands län",
@@ -127681,6 +129270,13 @@
   },
   {
     "region": "Hallands län",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 5628
+  },
+  {
+    "region": "Hallands län",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -128238,6 +129834,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 9104
+  },
+  {
+    "region": "Hallands län",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 8418
   },
   {
     "region": "Hallands län",
@@ -128801,6 +130404,13 @@
   },
   {
     "region": "Hallands län",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 2395
+  },
+  {
+    "region": "Hallands län",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -129358,6 +130968,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 1792
+  },
+  {
+    "region": "Hallands län",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 1787
   },
   {
     "region": "Hallands län",
@@ -129921,6 +131538,13 @@
   },
   {
     "region": "Hallands län",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 2430
+  },
+  {
+    "region": "Hallands län",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -130478,6 +132102,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 15110
+  },
+  {
+    "region": "Hallands län",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 15090
   },
   {
     "region": "Hallands län",
@@ -131041,6 +132672,13 @@
   },
   {
     "region": "Hallands län",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 9313
+  },
+  {
+    "region": "Hallands län",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -131598,6 +133236,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 16245
+  },
+  {
+    "region": "Hallands län",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 16651
   },
   {
     "region": "Hallands län",
@@ -132161,6 +133806,13 @@
   },
   {
     "region": "Hallands län",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 27383
+  },
+  {
+    "region": "Hallands län",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -132721,6 +134373,13 @@
   },
   {
     "region": "Hallands län",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 6494
+  },
+  {
+    "region": "Hallands län",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -133277,6 +134936,13 @@
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2026M08",
+    "antal": 164
+  },
+  {
+    "region": "Hallands län",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
     "antal": 164
   },
   {
@@ -133841,6 +135507,13 @@
   },
   {
     "region": "Västra Götalands län",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 934904
+  },
+  {
+    "region": "Västra Götalands län",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -134398,6 +136071,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 13977
+  },
+  {
+    "region": "Västra Götalands län",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 13610
   },
   {
     "region": "Västra Götalands län",
@@ -134961,6 +136641,13 @@
   },
   {
     "region": "Västra Götalands län",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 115291
+  },
+  {
+    "region": "Västra Götalands län",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -135518,6 +137205,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 10270
+  },
+  {
+    "region": "Västra Götalands län",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 10261
   },
   {
     "region": "Västra Götalands län",
@@ -136081,6 +137775,13 @@
   },
   {
     "region": "Västra Götalands län",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 62343
+  },
+  {
+    "region": "Västra Götalands län",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -136638,6 +138339,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 118689
+  },
+  {
+    "region": "Västra Götalands län",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 116476
   },
   {
     "region": "Västra Götalands län",
@@ -137201,6 +138909,13 @@
   },
   {
     "region": "Västra Götalands län",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 43290
+  },
+  {
+    "region": "Västra Götalands län",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -137758,6 +139473,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 40671
+  },
+  {
+    "region": "Västra Götalands län",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 39373
   },
   {
     "region": "Västra Götalands län",
@@ -138321,6 +140043,13 @@
   },
   {
     "region": "Västra Götalands län",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 37250
+  },
+  {
+    "region": "Västra Götalands län",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -138878,6 +140607,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 11227
+  },
+  {
+    "region": "Västra Götalands län",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 11279
   },
   {
     "region": "Västra Götalands län",
@@ -139441,6 +141177,13 @@
   },
   {
     "region": "Västra Götalands län",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 14664
+  },
+  {
+    "region": "Västra Götalands län",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -139998,6 +141741,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 125173
+  },
+  {
+    "region": "Västra Götalands län",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 125882
   },
   {
     "region": "Västra Götalands län",
@@ -140561,6 +142311,13 @@
   },
   {
     "region": "Västra Götalands län",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 63597
+  },
+  {
+    "region": "Västra Götalands län",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -141118,6 +142875,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 85638
+  },
+  {
+    "region": "Västra Götalands län",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 88471
   },
   {
     "region": "Västra Götalands län",
@@ -141681,6 +143445,13 @@
   },
   {
     "region": "Västra Götalands län",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 153024
+  },
+  {
+    "region": "Västra Götalands län",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -142241,6 +144012,13 @@
   },
   {
     "region": "Västra Götalands län",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 39149
+  },
+  {
+    "region": "Västra Götalands län",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -142798,6 +144576,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 873
+  },
+  {
+    "region": "Västra Götalands län",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 949
   },
   {
     "region": "Göteborg",
@@ -143361,6 +145146,13 @@
   },
   {
     "region": "Göteborg",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 399288
+  },
+  {
+    "region": "Göteborg",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -143918,6 +145710,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 639
+  },
+  {
+    "region": "Göteborg",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 636
   },
   {
     "region": "Göteborg",
@@ -144481,6 +146280,13 @@
   },
   {
     "region": "Göteborg",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 41561
+  },
+  {
+    "region": "Göteborg",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -145038,6 +146844,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 4332
+  },
+  {
+    "region": "Göteborg",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 4323
   },
   {
     "region": "Göteborg",
@@ -145601,6 +147414,13 @@
   },
   {
     "region": "Göteborg",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 18164
+  },
+  {
+    "region": "Göteborg",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -146158,6 +147978,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 42959
+  },
+  {
+    "region": "Göteborg",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 42561
   },
   {
     "region": "Göteborg",
@@ -146721,6 +148548,13 @@
   },
   {
     "region": "Göteborg",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 21027
+  },
+  {
+    "region": "Göteborg",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -147278,6 +149112,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 20049
+  },
+  {
+    "region": "Göteborg",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 19982
   },
   {
     "region": "Göteborg",
@@ -147841,6 +149682,13 @@
   },
   {
     "region": "Göteborg",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 26892
+  },
+  {
+    "region": "Göteborg",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -148398,6 +150246,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 6594
+  },
+  {
+    "region": "Göteborg",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 6612
   },
   {
     "region": "Göteborg",
@@ -148961,6 +150816,13 @@
   },
   {
     "region": "Göteborg",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 7432
+  },
+  {
+    "region": "Göteborg",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -149518,6 +151380,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 72028
+  },
+  {
+    "region": "Göteborg",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 72428
   },
   {
     "region": "Göteborg",
@@ -150081,6 +151950,13 @@
   },
   {
     "region": "Göteborg",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 29739
+  },
+  {
+    "region": "Göteborg",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -150638,6 +152514,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 33038
+  },
+  {
+    "region": "Göteborg",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 33606
   },
   {
     "region": "Göteborg",
@@ -151201,6 +153084,13 @@
   },
   {
     "region": "Göteborg",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 56038
+  },
+  {
+    "region": "Göteborg",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -151761,6 +153651,13 @@
   },
   {
     "region": "Göteborg",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 18075
+  },
+  {
+    "region": "Göteborg",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -152318,6 +154215,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 223
+  },
+  {
+    "region": "Göteborg",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 208
   },
   {
     "region": "Värmlands län",
@@ -152881,6 +154785,13 @@
   },
   {
     "region": "Värmlands län",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 135335
+  },
+  {
+    "region": "Värmlands län",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -153438,6 +155349,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 4838
+  },
+  {
+    "region": "Värmlands län",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 4636
   },
   {
     "region": "Värmlands län",
@@ -154001,6 +155919,13 @@
   },
   {
     "region": "Värmlands län",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 17553
+  },
+  {
+    "region": "Värmlands län",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -154558,6 +156483,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 1581
+  },
+  {
+    "region": "Värmlands län",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 1530
   },
   {
     "region": "Värmlands län",
@@ -155121,6 +157053,13 @@
   },
   {
     "region": "Värmlands län",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 10470
+  },
+  {
+    "region": "Värmlands län",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -155678,6 +157617,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 15910
+  },
+  {
+    "region": "Värmlands län",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 15481
   },
   {
     "region": "Värmlands län",
@@ -156241,6 +158187,13 @@
   },
   {
     "region": "Värmlands län",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 5511
+  },
+  {
+    "region": "Värmlands län",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -156798,6 +158751,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 5762
+  },
+  {
+    "region": "Värmlands län",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 5519
   },
   {
     "region": "Värmlands län",
@@ -157361,6 +159321,13 @@
   },
   {
     "region": "Värmlands län",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 3182
+  },
+  {
+    "region": "Värmlands län",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -157918,6 +159885,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 1272
+  },
+  {
+    "region": "Värmlands län",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 1251
   },
   {
     "region": "Värmlands län",
@@ -158481,6 +160455,13 @@
   },
   {
     "region": "Värmlands län",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 2169
+  },
+  {
+    "region": "Värmlands län",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -159038,6 +161019,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 12741
+  },
+  {
+    "region": "Värmlands län",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 12734
   },
   {
     "region": "Värmlands län",
@@ -159601,6 +161589,13 @@
   },
   {
     "region": "Värmlands län",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 9107
+  },
+  {
+    "region": "Värmlands län",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -160158,6 +162153,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 12946
+  },
+  {
+    "region": "Värmlands län",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 13344
   },
   {
     "region": "Värmlands län",
@@ -160721,6 +162723,13 @@
   },
   {
     "region": "Värmlands län",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 26996
+  },
+  {
+    "region": "Värmlands län",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -161281,6 +163290,13 @@
   },
   {
     "region": "Värmlands län",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 5705
+  },
+  {
+    "region": "Värmlands län",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -161838,6 +163854,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 136
+  },
+  {
+    "region": "Värmlands län",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 153
   },
   {
     "region": "Örebro län",
@@ -162401,6 +164424,13 @@
   },
   {
     "region": "Örebro län",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 155520
+  },
+  {
+    "region": "Örebro län",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -162958,6 +164988,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 2932
+  },
+  {
+    "region": "Örebro län",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 2914
   },
   {
     "region": "Örebro län",
@@ -163521,6 +165558,13 @@
   },
   {
     "region": "Örebro län",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 22646
+  },
+  {
+    "region": "Örebro län",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -164078,6 +166122,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 1415
+  },
+  {
+    "region": "Örebro län",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 1412
   },
   {
     "region": "Örebro län",
@@ -164641,6 +166692,13 @@
   },
   {
     "region": "Örebro län",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 10973
+  },
+  {
+    "region": "Örebro län",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -165198,6 +167256,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 18055
+  },
+  {
+    "region": "Örebro län",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 17687
   },
   {
     "region": "Örebro län",
@@ -165761,6 +167826,13 @@
   },
   {
     "region": "Örebro län",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 6876
+  },
+  {
+    "region": "Örebro län",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -166318,6 +168390,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 5222
+  },
+  {
+    "region": "Örebro län",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 5190
   },
   {
     "region": "Örebro län",
@@ -166881,6 +168960,13 @@
   },
   {
     "region": "Örebro län",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 3431
+  },
+  {
+    "region": "Örebro län",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -167438,6 +169524,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 1231
+  },
+  {
+    "region": "Örebro län",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 1220
   },
   {
     "region": "Örebro län",
@@ -168001,6 +170094,13 @@
   },
   {
     "region": "Örebro län",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 2591
+  },
+  {
+    "region": "Örebro län",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -168558,6 +170658,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 14636
+  },
+  {
+    "region": "Örebro län",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 14619
   },
   {
     "region": "Örebro län",
@@ -169121,6 +171228,13 @@
   },
   {
     "region": "Örebro län",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 13433
+  },
+  {
+    "region": "Örebro län",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -169678,6 +171792,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 14740
+  },
+  {
+    "region": "Örebro län",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 15205
   },
   {
     "region": "Örebro län",
@@ -170241,6 +172362,13 @@
   },
   {
     "region": "Örebro län",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 31335
+  },
+  {
+    "region": "Örebro län",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -170801,6 +172929,13 @@
   },
   {
     "region": "Örebro län",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 5829
+  },
+  {
+    "region": "Örebro län",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -171358,6 +173493,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 158
+  },
+  {
+    "region": "Örebro län",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 155
   },
   {
     "region": "Västmanlands län",
@@ -171921,6 +174063,13 @@
   },
   {
     "region": "Västmanlands län",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 130655
+  },
+  {
+    "region": "Västmanlands län",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -172478,6 +174627,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 2136
+  },
+  {
+    "region": "Västmanlands län",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 2086
   },
   {
     "region": "Västmanlands län",
@@ -173041,6 +175197,13 @@
   },
   {
     "region": "Västmanlands län",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 21539
+  },
+  {
+    "region": "Västmanlands län",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -173598,6 +175761,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 1915
+  },
+  {
+    "region": "Västmanlands län",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 1868
   },
   {
     "region": "Västmanlands län",
@@ -174161,6 +176331,13 @@
   },
   {
     "region": "Västmanlands län",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 9190
+  },
+  {
+    "region": "Västmanlands län",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -174718,6 +176895,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 14551
+  },
+  {
+    "region": "Västmanlands län",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 14360
   },
   {
     "region": "Västmanlands län",
@@ -175281,6 +177465,13 @@
   },
   {
     "region": "Västmanlands län",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 4993
+  },
+  {
+    "region": "Västmanlands län",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -175838,6 +178029,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 4618
+  },
+  {
+    "region": "Västmanlands län",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 4575
   },
   {
     "region": "Västmanlands län",
@@ -176401,6 +178599,13 @@
   },
   {
     "region": "Västmanlands län",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 2537
+  },
+  {
+    "region": "Västmanlands län",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -176958,6 +179163,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 1036
+  },
+  {
+    "region": "Västmanlands län",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 1040
   },
   {
     "region": "Västmanlands län",
@@ -177521,6 +179733,13 @@
   },
   {
     "region": "Västmanlands län",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 2009
+  },
+  {
+    "region": "Västmanlands län",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -178078,6 +180297,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 16001
+  },
+  {
+    "region": "Västmanlands län",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 16005
   },
   {
     "region": "Västmanlands län",
@@ -178641,6 +180867,13 @@
   },
   {
     "region": "Västmanlands län",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 7547
+  },
+  {
+    "region": "Västmanlands län",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -179198,6 +181431,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 13630
+  },
+  {
+    "region": "Västmanlands län",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 13610
   },
   {
     "region": "Västmanlands län",
@@ -179761,6 +182001,13 @@
   },
   {
     "region": "Västmanlands län",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 24588
+  },
+  {
+    "region": "Västmanlands län",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -180321,6 +182568,13 @@
   },
   {
     "region": "Västmanlands län",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 4565
+  },
+  {
+    "region": "Västmanlands län",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -180878,6 +183132,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 137
+  },
+  {
+    "region": "Västmanlands län",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 145
   },
   {
     "region": "Dalarnas län",
@@ -181441,6 +183702,13 @@
   },
   {
     "region": "Dalarnas län",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 142071
+  },
+  {
+    "region": "Dalarnas län",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -181998,6 +184266,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 4638
+  },
+  {
+    "region": "Dalarnas län",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 4551
   },
   {
     "region": "Dalarnas län",
@@ -182561,6 +184836,13 @@
   },
   {
     "region": "Dalarnas län",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 21293
+  },
+  {
+    "region": "Dalarnas län",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -183118,6 +185400,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 1809
+  },
+  {
+    "region": "Dalarnas län",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 1789
   },
   {
     "region": "Dalarnas län",
@@ -183681,6 +185970,13 @@
   },
   {
     "region": "Dalarnas län",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 12581
+  },
+  {
+    "region": "Dalarnas län",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -184238,6 +186534,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 15679
+  },
+  {
+    "region": "Dalarnas län",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 15271
   },
   {
     "region": "Dalarnas län",
@@ -184801,6 +187104,13 @@
   },
   {
     "region": "Dalarnas län",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 5088
+  },
+  {
+    "region": "Dalarnas län",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -185358,6 +187668,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 5828
+  },
+  {
+    "region": "Dalarnas län",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 5393
   },
   {
     "region": "Dalarnas län",
@@ -185921,6 +188238,13 @@
   },
   {
     "region": "Dalarnas län",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 2200
+  },
+  {
+    "region": "Dalarnas län",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -186478,6 +188802,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 1044
+  },
+  {
+    "region": "Dalarnas län",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 1052
   },
   {
     "region": "Dalarnas län",
@@ -187041,6 +189372,13 @@
   },
   {
     "region": "Dalarnas län",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 2198
+  },
+  {
+    "region": "Dalarnas län",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -187598,6 +189936,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 12331
+  },
+  {
+    "region": "Dalarnas län",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 12209
   },
   {
     "region": "Dalarnas län",
@@ -188161,6 +190506,13 @@
   },
   {
     "region": "Dalarnas län",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 9301
+  },
+  {
+    "region": "Dalarnas län",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -188718,6 +191070,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 13469
+  },
+  {
+    "region": "Dalarnas län",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 13772
   },
   {
     "region": "Dalarnas län",
@@ -189281,6 +191640,13 @@
   },
   {
     "region": "Dalarnas län",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 28739
+  },
+  {
+    "region": "Dalarnas län",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -189841,6 +192207,13 @@
   },
   {
     "region": "Dalarnas län",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 6520
+  },
+  {
+    "region": "Dalarnas län",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -190398,6 +192771,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 120
+  },
+  {
+    "region": "Dalarnas län",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 117
   },
   {
     "region": "Gävleborgs län",
@@ -190961,6 +193341,13 @@
   },
   {
     "region": "Gävleborgs län",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 135365
+  },
+  {
+    "region": "Gävleborgs län",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -191518,6 +193905,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 4252
+  },
+  {
+    "region": "Gävleborgs län",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 4192
   },
   {
     "region": "Gävleborgs län",
@@ -192081,6 +194475,13 @@
   },
   {
     "region": "Gävleborgs län",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 17781
+  },
+  {
+    "region": "Gävleborgs län",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -192638,6 +195039,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 1776
+  },
+  {
+    "region": "Gävleborgs län",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 1759
   },
   {
     "region": "Gävleborgs län",
@@ -193201,6 +195609,13 @@
   },
   {
     "region": "Gävleborgs län",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 11483
+  },
+  {
+    "region": "Gävleborgs län",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -193758,6 +196173,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 13415
+  },
+  {
+    "region": "Gävleborgs län",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 13000
   },
   {
     "region": "Gävleborgs län",
@@ -194321,6 +196743,13 @@
   },
   {
     "region": "Gävleborgs län",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 6265
+  },
+  {
+    "region": "Gävleborgs län",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -194878,6 +197307,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 5658
+  },
+  {
+    "region": "Gävleborgs län",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 5359
   },
   {
     "region": "Gävleborgs län",
@@ -195441,6 +197877,13 @@
   },
   {
     "region": "Gävleborgs län",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 2925
+  },
+  {
+    "region": "Gävleborgs län",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -195998,6 +198441,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 933
+  },
+  {
+    "region": "Gävleborgs län",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 948
   },
   {
     "region": "Gävleborgs län",
@@ -196561,6 +199011,13 @@
   },
   {
     "region": "Gävleborgs län",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 2260
+  },
+  {
+    "region": "Gävleborgs län",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -197118,6 +199575,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 12920
+  },
+  {
+    "region": "Gävleborgs län",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 12828
   },
   {
     "region": "Gävleborgs län",
@@ -197681,6 +200145,13 @@
   },
   {
     "region": "Gävleborgs län",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 10379
+  },
+  {
+    "region": "Gävleborgs län",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -198238,6 +200709,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 12524
+  },
+  {
+    "region": "Gävleborgs län",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 13027
   },
   {
     "region": "Gävleborgs län",
@@ -198801,6 +201279,13 @@
   },
   {
     "region": "Gävleborgs län",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 26919
+  },
+  {
+    "region": "Gävleborgs län",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -199361,6 +201846,13 @@
   },
   {
     "region": "Gävleborgs län",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 6093
+  },
+  {
+    "region": "Gävleborgs län",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -199918,6 +202410,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 146
+  },
+  {
+    "region": "Gävleborgs län",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 145
   },
   {
     "region": "Västernorrlands län",
@@ -200481,6 +202980,13 @@
   },
   {
     "region": "Västernorrlands län",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 121560
+  },
+  {
+    "region": "Västernorrlands län",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -201038,6 +203544,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 4315
+  },
+  {
+    "region": "Västernorrlands län",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 4090
   },
   {
     "region": "Västernorrlands län",
@@ -201601,6 +204114,13 @@
   },
   {
     "region": "Västernorrlands län",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 14632
+  },
+  {
+    "region": "Västernorrlands län",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -202158,6 +204678,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 1921
+  },
+  {
+    "region": "Västernorrlands län",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 1902
   },
   {
     "region": "Västernorrlands län",
@@ -202721,6 +205248,13 @@
   },
   {
     "region": "Västernorrlands län",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 9000
+  },
+  {
+    "region": "Västernorrlands län",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -203278,6 +205812,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 12103
+  },
+  {
+    "region": "Västernorrlands län",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 11789
   },
   {
     "region": "Västernorrlands län",
@@ -203841,6 +206382,13 @@
   },
   {
     "region": "Västernorrlands län",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 5080
+  },
+  {
+    "region": "Västernorrlands län",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -204398,6 +206946,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 4788
+  },
+  {
+    "region": "Västernorrlands län",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 4559
   },
   {
     "region": "Västernorrlands län",
@@ -204961,6 +207516,13 @@
   },
   {
     "region": "Västernorrlands län",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 3468
+  },
+  {
+    "region": "Västernorrlands län",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -205518,6 +208080,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 3496
+  },
+  {
+    "region": "Västernorrlands län",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 3466
   },
   {
     "region": "Västernorrlands län",
@@ -206081,6 +208650,13 @@
   },
   {
     "region": "Västernorrlands län",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 2178
+  },
+  {
+    "region": "Västernorrlands län",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -206641,6 +209217,13 @@
   },
   {
     "region": "Västernorrlands län",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 10831
+  },
+  {
+    "region": "Västernorrlands län",
     "branschkod": "O",
     "bransch": "civila myndigheter och försvaret",
     "månad": "2020M01",
@@ -207197,6 +209780,13 @@
     "branschkod": "O",
     "bransch": "civila myndigheter och försvaret",
     "månad": "2026M08",
+    "antal": 11063
+  },
+  {
+    "region": "Västernorrlands län",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
     "antal": 11063
   },
   {
@@ -207761,6 +210351,13 @@
   },
   {
     "region": "Västernorrlands län",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 11474
+  },
+  {
+    "region": "Västernorrlands län",
     "branschkod": "Q",
     "bransch": "enheter för vård och omsorg, socialtjänst",
     "månad": "2020M01",
@@ -208318,6 +210915,13 @@
     "bransch": "enheter för vård och omsorg, socialtjänst",
     "månad": "2026M08",
     "antal": 23233
+  },
+  {
+    "region": "Västernorrlands län",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 22617
   },
   {
     "region": "Västernorrlands län",
@@ -208881,6 +211485,13 @@
   },
   {
     "region": "Västernorrlands län",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 5320
+  },
+  {
+    "region": "Västernorrlands län",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -209438,6 +212049,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 83
+  },
+  {
+    "region": "Västernorrlands län",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 93
   },
   {
     "region": "Jämtlands län",
@@ -210001,6 +212619,13 @@
   },
   {
     "region": "Jämtlands län",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 67557
+  },
+  {
+    "region": "Jämtlands län",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -210558,6 +213183,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 3390
+  },
+  {
+    "region": "Jämtlands län",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 3354
   },
   {
     "region": "Jämtlands län",
@@ -211121,6 +213753,13 @@
   },
   {
     "region": "Jämtlands län",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 4612
+  },
+  {
+    "region": "Jämtlands län",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -211678,6 +214317,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 1180
+  },
+  {
+    "region": "Jämtlands län",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 1154
   },
   {
     "region": "Jämtlands län",
@@ -212241,6 +214887,13 @@
   },
   {
     "region": "Jämtlands län",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 5154
+  },
+  {
+    "region": "Jämtlands län",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -212798,6 +215451,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 6873
+  },
+  {
+    "region": "Jämtlands län",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 6757
   },
   {
     "region": "Jämtlands län",
@@ -213361,6 +216021,13 @@
   },
   {
     "region": "Jämtlands län",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 2583
+  },
+  {
+    "region": "Jämtlands län",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -213918,6 +216585,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 3556
+  },
+  {
+    "region": "Jämtlands län",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 3335
   },
   {
     "region": "Jämtlands län",
@@ -214481,6 +217155,13 @@
   },
   {
     "region": "Jämtlands län",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 1363
+  },
+  {
+    "region": "Jämtlands län",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -215037,6 +217718,13 @@
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
+    "antal": 765
+  },
+  {
+    "region": "Jämtlands län",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
     "antal": 765
   },
   {
@@ -215601,6 +218289,13 @@
   },
   {
     "region": "Jämtlands län",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 1055
+  },
+  {
+    "region": "Jämtlands län",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -216158,6 +218853,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 7445
+  },
+  {
+    "region": "Jämtlands län",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 7472
   },
   {
     "region": "Jämtlands län",
@@ -216721,6 +219423,13 @@
   },
   {
     "region": "Jämtlands län",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 7026
+  },
+  {
+    "region": "Jämtlands län",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -217278,6 +219987,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 6484
+  },
+  {
+    "region": "Jämtlands län",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 6677
   },
   {
     "region": "Jämtlands län",
@@ -217841,6 +220557,13 @@
   },
   {
     "region": "Jämtlands län",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 12981
+  },
+  {
+    "region": "Jämtlands län",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -218401,6 +221124,13 @@
   },
   {
     "region": "Jämtlands län",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 3221
+  },
+  {
+    "region": "Jämtlands län",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -218958,6 +221688,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 57
+  },
+  {
+    "region": "Jämtlands län",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 50
   },
   {
     "region": "Västerbottens län",
@@ -219521,6 +222258,13 @@
   },
   {
     "region": "Västerbottens län",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 143210
+  },
+  {
+    "region": "Västerbottens län",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -220078,6 +222822,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 4937
+  },
+  {
+    "region": "Västerbottens län",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 4795
   },
   {
     "region": "Västerbottens län",
@@ -220641,6 +223392,13 @@
   },
   {
     "region": "Västerbottens län",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 16487
+  },
+  {
+    "region": "Västerbottens län",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -221198,6 +223956,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 2549
+  },
+  {
+    "region": "Västerbottens län",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 2547
   },
   {
     "region": "Västerbottens län",
@@ -221761,6 +224526,13 @@
   },
   {
     "region": "Västerbottens län",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 11687
+  },
+  {
+    "region": "Västerbottens län",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -222318,6 +225090,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 13952
+  },
+  {
+    "region": "Västerbottens län",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 13494
   },
   {
     "region": "Västerbottens län",
@@ -222881,6 +225660,13 @@
   },
   {
     "region": "Västerbottens län",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 6117
+  },
+  {
+    "region": "Västerbottens län",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -223438,6 +226224,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 5203
+  },
+  {
+    "region": "Västerbottens län",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 5007
   },
   {
     "region": "Västerbottens län",
@@ -224001,6 +226794,13 @@
   },
   {
     "region": "Västerbottens län",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 4158
+  },
+  {
+    "region": "Västerbottens län",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -224558,6 +227358,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 1802
+  },
+  {
+    "region": "Västerbottens län",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 1788
   },
   {
     "region": "Västerbottens län",
@@ -225121,6 +227928,13 @@
   },
   {
     "region": "Västerbottens län",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 2314
+  },
+  {
+    "region": "Västerbottens län",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -225678,6 +228492,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 13012
+  },
+  {
+    "region": "Västerbottens län",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 12922
   },
   {
     "region": "Västerbottens län",
@@ -226241,6 +229062,13 @@
   },
   {
     "region": "Västerbottens län",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 9003
+  },
+  {
+    "region": "Västerbottens län",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -226798,6 +229626,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 16607
+  },
+  {
+    "region": "Västerbottens län",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 16856
   },
   {
     "region": "Västerbottens län",
@@ -227361,6 +230196,13 @@
   },
   {
     "region": "Västerbottens län",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 29838
+  },
+  {
+    "region": "Västerbottens län",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -227921,6 +230763,13 @@
   },
   {
     "region": "Västerbottens län",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 6019
+  },
+  {
+    "region": "Västerbottens län",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -228478,6 +231327,13 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 155
+  },
+  {
+    "region": "Västerbottens län",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 157
   },
   {
     "region": "Norrbottens län",
@@ -229041,6 +231897,13 @@
   },
   {
     "region": "Norrbottens län",
+    "branschkod": "A-U+US",
+    "bransch": "Total",
+    "månad": "2026M09",
+    "antal": 132310
+  },
+  {
+    "region": "Norrbottens län",
     "branschkod": "A",
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2020M01",
@@ -229598,6 +232461,13 @@
     "bransch": "företag inom jordbruk, skogsbruk och fiske",
     "månad": "2026M08",
     "antal": 3850
+  },
+  {
+    "region": "Norrbottens län",
+    "branschkod": "A",
+    "bransch": "företag inom jordbruk, skogsbruk och fiske",
+    "månad": "2026M09",
+    "antal": 3741
   },
   {
     "region": "Norrbottens län",
@@ -230161,6 +233031,13 @@
   },
   {
     "region": "Norrbottens län",
+    "branschkod": "B+C",
+    "bransch": "tillverkningsindustri; gruvor och mineralutvinningsindustri",
+    "månad": "2026M09",
+    "antal": 17788
+  },
+  {
+    "region": "Norrbottens län",
     "branschkod": "D+E",
     "bransch": "företag inom energi och miljö",
     "månad": "2020M01",
@@ -230718,6 +233595,13 @@
     "bransch": "företag inom energi och miljö",
     "månad": "2026M08",
     "antal": 2074
+  },
+  {
+    "region": "Norrbottens län",
+    "branschkod": "D+E",
+    "bransch": "företag inom energi och miljö",
+    "månad": "2026M09",
+    "antal": 2068
   },
   {
     "region": "Norrbottens län",
@@ -231281,6 +234165,13 @@
   },
   {
     "region": "Norrbottens län",
+    "branschkod": "F",
+    "bransch": "byggindustri",
+    "månad": "2026M09",
+    "antal": 13437
+  },
+  {
+    "region": "Norrbottens län",
     "branschkod": "G",
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2020M01",
@@ -231838,6 +234729,13 @@
     "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
     "månad": "2026M08",
     "antal": 12538
+  },
+  {
+    "region": "Norrbottens län",
+    "branschkod": "G",
+    "bransch": "handel; serviceverkstäder för motorfordon och motorcyklar",
+    "månad": "2026M09",
+    "antal": 12155
   },
   {
     "region": "Norrbottens län",
@@ -232401,6 +235299,13 @@
   },
   {
     "region": "Norrbottens län",
+    "branschkod": "H",
+    "bransch": "transport- och magasineringsföretag",
+    "månad": "2026M09",
+    "antal": 5485
+  },
+  {
+    "region": "Norrbottens län",
     "branschkod": "I",
     "bransch": "hotell och restauranger",
     "månad": "2020M01",
@@ -232958,6 +235863,13 @@
     "bransch": "hotell och restauranger",
     "månad": "2026M08",
     "antal": 5614
+  },
+  {
+    "region": "Norrbottens län",
+    "branschkod": "I",
+    "bransch": "hotell och restauranger",
+    "månad": "2026M09",
+    "antal": 5385
   },
   {
     "region": "Norrbottens län",
@@ -233521,6 +236433,13 @@
   },
   {
     "region": "Norrbottens län",
+    "branschkod": "J",
+    "bransch": "informations- och kommunikationsföretag",
+    "månad": "2026M09",
+    "antal": 2336
+  },
+  {
+    "region": "Norrbottens län",
     "branschkod": "K",
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2020M01",
@@ -234078,6 +236997,13 @@
     "bransch": "kreditinstitut och försäkringsbolag m.m.",
     "månad": "2026M08",
     "antal": 1812
+  },
+  {
+    "region": "Norrbottens län",
+    "branschkod": "K",
+    "bransch": "kreditinstitut och försäkringsbolag m.m.",
+    "månad": "2026M09",
+    "antal": 1834
   },
   {
     "region": "Norrbottens län",
@@ -234641,6 +237567,13 @@
   },
   {
     "region": "Norrbottens län",
+    "branschkod": "L",
+    "bransch": "fastighetsbolag och fastighetsförvaltare",
+    "månad": "2026M09",
+    "antal": 2011
+  },
+  {
+    "region": "Norrbottens län",
     "branschkod": "M+N",
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2020M01",
@@ -235198,6 +238131,13 @@
     "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
     "månad": "2026M08",
     "antal": 14305
+  },
+  {
+    "region": "Norrbottens län",
+    "branschkod": "M+N",
+    "bransch": "företag inom juridik, ekonomi, vetenskap och teknik; företag inom uthyrning, fastighetsservice, resetjänster och andra stödtjänster",
+    "månad": "2026M09",
+    "antal": 14319
   },
   {
     "region": "Norrbottens län",
@@ -235761,6 +238701,13 @@
   },
   {
     "region": "Norrbottens län",
+    "branschkod": "O",
+    "bransch": "civila myndigheter och försvaret",
+    "månad": "2026M09",
+    "antal": 11933
+  },
+  {
+    "region": "Norrbottens län",
     "branschkod": "P",
     "bransch": "utbildningsväsendet",
     "månad": "2020M01",
@@ -236318,6 +239265,13 @@
     "bransch": "utbildningsväsendet",
     "månad": "2026M08",
     "antal": 11423
+  },
+  {
+    "region": "Norrbottens län",
+    "branschkod": "P",
+    "bransch": "utbildningsväsendet",
+    "månad": "2026M09",
+    "antal": 11875
   },
   {
     "region": "Norrbottens län",
@@ -236881,6 +239835,13 @@
   },
   {
     "region": "Norrbottens län",
+    "branschkod": "Q",
+    "bransch": "enheter för vård och omsorg, socialtjänst",
+    "månad": "2026M09",
+    "antal": 22997
+  },
+  {
+    "region": "Norrbottens län",
     "branschkod": "R+S+T+U",
     "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
     "månad": "2020M01",
@@ -237441,6 +240402,13 @@
   },
   {
     "region": "Norrbottens län",
+    "branschkod": "R+S+T+U",
+    "bransch": "enheter för kultur, nöje och fritid; andra serviceföretag m.m.",
+    "månad": "2026M09",
+    "antal": 4836
+  },
+  {
+    "region": "Norrbottens län",
     "branschkod": "US",
     "bransch": "uppgift saknas",
     "månad": "2020M01",
@@ -237998,5 +240966,12 @@
     "bransch": "uppgift saknas",
     "månad": "2026M08",
     "antal": 108
+  },
+  {
+    "region": "Norrbottens län",
+    "branschkod": "US",
+    "bransch": "uppgift saknas",
+    "månad": "2026M09",
+    "antal": 103
   }
 ]
